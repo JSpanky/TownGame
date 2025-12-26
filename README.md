@@ -1,0 +1,1 @@
+This is my attempt of making a clash of clans like game. Most of the images will be either copied online or ai generated because I want to focus on features and coding vs style at first. Once everything is working I will hopefully clean it up. 
