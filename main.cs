@@ -1,9 +1,13 @@
 using System;
+using System.Windows.Forms;
 
-class Program
+static class Program
 {
+    [STAThread]
     static void Main()
     {
-        Console.WriteLine("Hello, World!");
+        Application.EnableVisualStyles();
+        Application.SetCompatibleTextRenderingDefault(false);
+        Application.Run(new GameForm());
     }
 }

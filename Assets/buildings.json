@@ -1,0 +1,22 @@
+{
+  "TownCenter": {
+    "displayName": "Town Center",
+    "levels": [
+      { "buildTime": 0, "capacity": 0 }
+    ]
+  },
+  "Hut": {
+    "displayName": "Hut",
+    "levels": [
+      { "buildTime": 5, "capacity": 2 },
+      { "buildTime": 6, "capacity": 3 }
+    ]
+  },
+  "ArmyCamp": {
+    "displayName": "Army Camp",
+    "levels": [
+      { "buildTime": 10, "capacity": 10 },
+      { "buildTime": 8, "capacity": 20 }
+    ]
+  }
+}

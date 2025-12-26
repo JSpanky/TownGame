@@ -1,0 +1,15 @@
+D:\TownGame\obj\Debug\net7.0-windows\TownGame.GeneratedMSBuildEditorConfig.editorconfig
+D:\TownGame\obj\Debug\net7.0-windows\TownGame.AssemblyInfoInputs.cache
+D:\TownGame\obj\Debug\net7.0-windows\TownGame.AssemblyInfo.cs
+D:\TownGame\obj\Debug\net7.0-windows\TownGame.csproj.CoreCompileInputs.cache
+D:\TownGame\obj\Debug\net7.0-windows\TownGame.sourcelink.json
+D:\TownGame\bin\Debug\net7.0-windows\TownGame.exe
+D:\TownGame\bin\Debug\net7.0-windows\TownGame.deps.json
+D:\TownGame\bin\Debug\net7.0-windows\TownGame.runtimeconfig.json
+D:\TownGame\bin\Debug\net7.0-windows\TownGame.dll
+D:\TownGame\bin\Debug\net7.0-windows\TownGame.pdb
+D:\TownGame\obj\Debug\net7.0-windows\TownGame.dll
+D:\TownGame\obj\Debug\net7.0-windows\refint\TownGame.dll
+D:\TownGame\obj\Debug\net7.0-windows\TownGame.pdb
+D:\TownGame\obj\Debug\net7.0-windows\TownGame.genruntimeconfig.cache
+D:\TownGame\obj\Debug\net7.0-windows\ref\TownGame.dll

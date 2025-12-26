@@ -1,0 +1,5 @@
+D:\TownGame\obj\Debug\net7.0\TownGame.GeneratedMSBuildEditorConfig.editorconfig
+D:\TownGame\obj\Debug\net7.0\TownGame.AssemblyInfoInputs.cache
+D:\TownGame\obj\Debug\net7.0\TownGame.AssemblyInfo.cs
+D:\TownGame\obj\Debug\net7.0\TownGame.csproj.CoreCompileInputs.cache
+D:\TownGame\obj\Debug\net7.0\TownGame.sourcelink.json
